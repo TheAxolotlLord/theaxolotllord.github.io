@@ -1,7 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&family=Lexend:wght@100..900&family=Stalinist+One&display=swap');
 
+:root {
+    --bg-offwhite: #FEC;
+	--header-blue: #69B;
+}
+
 body {
-    background: linear-gradient(50deg, #0D1117 0%, #131a22 100%);
+    background: var(--bg-offwhite);
     min-height: 100vh;
     margin: 0vh;
 }
@@ -34,7 +39,7 @@ nav {
   justify-content: space-around;
   align-items: center;
   min-height: 8vh;
-  background: linear-gradient(-50deg, #0d1015 0%, #000000 100%);
+  background: var(--header-blue);
   font-family: "Montserrat", sans-serif;
 }
 
