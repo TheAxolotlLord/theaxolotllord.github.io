@@ -11,7 +11,7 @@
     <link rel="shortcut icon" href="img/favicon_tal.png" type="image/x-icon">
 </head>
 
-<body>
+<body class="off_optional_theme">
     <!-- This is the navagation bar. -->
     <nav>
         <div class="header">
@@ -21,9 +21,10 @@
             <li><a href="./index"><span class="material-icons">home</span></a></li>
             <li><a href="./music_download"><span class="material-icons">music_note</span></a></li>
             <li><a href="https://youtube.com/@realaxolotllord"><span class="material-icons">smart_display</span></a></li>
-            <li><a onclick="darkMode();"><span class="material-icons">dark_mode</span></a></li>
+            <li><a onclick="toggleTheme()"><span class="material-icons">dark_mode</span></a></li>
         </ul>
     </nav>
+
     <br>
     <h2>Newest Video</h2>
     <br>
@@ -42,8 +43,9 @@
 </body>
 </html>
 
+<script src="indjs.js"></script>
+
 <script>
-    let darkModeClicks = 0;
     function gdColon(){
         window.location='https://gdcolon.com';
     }
@@ -53,43 +55,5 @@
     function music(){
         window.location="./music_randomizer.html";
     }
-    function darkMode(){
-        if (darkModeClicks == 0) {
-            alert("Ahaha! I'm not adding light mode, fool.")
-        };
-        if (darkModeClicks == 1) {
-            alert("Nice try, not happening!")
-        };
-        if (darkModeClicks == 2) {
-            alert("I said it's not happening.")
-        };
-        if (darkModeClicks == 3) {
-            alert("Stop that, it's not going to happen.")
-        };
-        if (darkModeClicks == 4) {
-            alert("Fine. Click again for light mode.")
-        };
-        if (darkModeClicks == 5) {
-            alert("PSYCH! Not happening THAT easy.")
-        };
-        if (darkModeClicks == 6) {
-            alert("Alright, you can go away now.")
-        };
-        if (darkModeClicks == 7) {
-            alert("Cars 2.")
-        };
-        if (darkModeClicks == 8) {
-            alert("A job.")
-        };
-        if (darkModeClicks == 9) {
-            alert("How are you not scared? That normally works.")
-        };
-        if (darkModeClicks == 10) {
-            alert("I don't have all the time in the world. Now good day.")
-        };
-        if (darkModeClicks > 10) {
-            alert("Stop.")
-        }
-        darkModeClicks++;
-    }
 </script>
+
