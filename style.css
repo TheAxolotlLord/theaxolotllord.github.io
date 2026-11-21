@@ -90,7 +90,7 @@ a:hover.active {
 .quickbutton {
     border: none;
     text-decoration: none;
-    background-color: rgba(117, 142, 255, 0.644);
+    background-color: rgba(120, 0, 0, 0.8);
     border-radius: 10px;
     padding: 10px 30px;
     width: 250px;
